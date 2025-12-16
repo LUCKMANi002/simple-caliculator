@@ -1,0 +1,45 @@
+.main-div{
+   text-align: center;
+    
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+}
+p{
+    font-size: 40px;
+}
+
+input{
+    width: 100px;
+    padding: 20px;
+    border: none;
+    background-color: whitesmoke;
+}
+
+.buttons-div{
+   display: flex;
+   margin-left: 100px;
+   gap: 20px;
+   flex-direction: column;
+}
+
+button{
+    padding: 10px 30px;
+    font-weight: bold;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00000098;
+    color: white;
+}
+
+.iquar{
+    text-align: center;
+    
+}
+
+#iqua{
+    width: 250px;
+}
